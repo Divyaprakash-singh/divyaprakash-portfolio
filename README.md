@@ -59,6 +59,6 @@ I am looking for opportunities as an MIS Analyst, Senior MIS Analyst, Data Analy
 
 - **Email:** divyaprakashraj48@gmail.com
 - **GitHub:** [Divyaprakash-singh](https://github.com/Divyaprakash-singh)
-- **LinkedIn:** Add your LinkedIn profile URL here
+- **LinkedIn:**(https://www.linkedin.com/in/divyaprakash-singh-7640662a7)
 
 Thank you for visiting my portfolio!
